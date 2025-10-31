@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriSmart Platform - Smart Agriculture Monitoring</title>
+    <meta name="description" content="Smart Agriculture Monitoring Platform for crop yield prediction, plant disease detection, and farm management using AI and IoT technology.">
+    <meta name="keywords" content="smart agriculture, precision farming, crop prediction, plant disease detection, IoT sensors, agriculture analytics">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="AgriSmart Platform - Smart Agriculture Monitoring">
+    <meta property="og:description" content="Smart Agriculture Monitoring Platform for crop yield prediction, plant disease detection, and farm management using AI and IoT technology.">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌱</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-icon">🌱</div>
+                    <div class="logo-text">
+                        <h1>AgriSmart Platform</h1>
+                        <p>Smart Agriculture Monitoring</p>
+                    </div>
+                </div>
+                
+                <div class="header-actions">
+                    <select id="languageSelector" class="language-selector">
+                        <option value="English">English</option>
+                        <option value="Hindi">Hindi</option>
+                        <option value="Telugu">Telugu</option>
+                        <option value="Tamil">Tamil</option>
+                        <option value="Spanish">Spanish</option>
+                    </select>
+                    
+                    <button class="btn btn-outline" onclick="shareResults()">
+                        <i class="fas fa-share-alt"></i>
+                        Share
+                    </button>
+                    
+                    <button class="btn btn-primary" onclick="downloadReport()">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Tab Navigation -->
+            <div class="tab-navigation">
+                <button class="tab-btn active" data-tab="home">🏠 Home</button>
+                <button class="tab-btn" data-tab="blog">📚 Blog</button>
+                <button class="tab-btn" data-tab="about">ℹ️ About</button>
+                <button class="tab-btn" data-tab="prediction">🌾 Crop Yield</button>
+                <button class="tab-btn" data-tab="disease">🌿 Disease Detection</button>
+                <button class="tab-btn" data-tab="sensors">🛰️ Live Sensors</button>
+                <button class="tab-btn" data-tab="analytics">📊 Analytics</button>
+                <button class="tab-btn" data-tab="tips">💡 Smart Tips</button>
+            </div>
+
+            <!-- Tab Content -->
+            
+            <!-- Home Tab -->
+            <div id="home" class="tab-content active">
+                <div class="hero-section">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h1 class="hero-title">
+                                Smart Agriculture
+                                <span class="gradient-text">Monitoring Platform</span>
+                            </h1>
+                            <p class="hero-description">
+                                Welcome to the Smart Agriculture Monitoring Platform. This tool helps farmers predict crop yield, 
+                                detect plant diseases, and manage farming efficiently using data and AI technology.
+                            </p>
+                            <button class="btn btn-primary btn-large">
+                                Get Started
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                        <div class="hero-image">
+                            <img src="c:\Users\dell\Desktop\wtttt\1.jpg" alt="Smart Agriculture Technology">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature Images -->
+                <section class="features-section">
+                    <h2 class="section-title">Advanced Agriculture Technology</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <img src="images/smart-sensors.jpg" alt="Smart Sensors">
+                            <div class="feature-content">
+                                <h3>Smart Sensors</h3>
+                                <p>IoT sensors for real-time monitoring of soil, weather, and crop conditions</p>
+                            </div>
+                        </div>
+                        <div class="feature-card">
+                            <img src="images/agriculture-drone.jpg" alt="Agriculture Drone">
+                            <div class="feature-content">
+                                <h3>Drone Monitoring</h3>
+                                <p>Aerial surveillance and precision agriculture using advanced drones</p>
+                            </div>
+                        </div>
+                        <div class="feature-card">
+                            <img src="images/irrigation-system.jpg" alt="Smart Irrigation">
+                            <div class="feature-content">
+                                <h3>Smart Irrigation</h3>
+                                <p>Automated water management and efficient irrigation systems</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- How to Use -->
+                <section class="how-to-use">
+                    <div class="card gradient-card">
+                        <h2 class="section-title">How to Use This Platform</h2>
+                        <div class="steps-grid">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <h3>Start Prediction</h3>
+                                <p>Go to 'Crop Yield' tab to estimate crop yield based on agricultural parameters</p>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <h3>Detect Diseases</h3>
+                                <p>Use 'Disease Detection' to upload plant images and get treatment advice</p>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <h3>Monitor Sensors</h3>
+                                <p>Check 'Live Sensors' for real-time environmental data and analytics</p>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">4</div>
+                                <h3>Get Insights</h3>
+                                <p>Switch languages, download reports, or share your results with others</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Blog Tab -->
+            <div id="blog" class="tab-content">
+                <div class="blog-header">
+                    <h1>Agriculture Insights</h1>
+                    <p>Stay updated with the latest trends and innovations in smart agriculture</p>
+                </div>
+
+                <div class="blog-posts">
+                    <article class="blog-post">
+                        <div class="blog-image">
+                            <img src="images/smart-sensors.jpg" alt="Precision Farming">
+                            <div class="blog-category">Technology</div>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="fas fa-user"></i> Dr. Sarah Johnson</span>
+                                <span><i class="fas fa-calendar"></i> March 15, 2024</span>
+                                <span>5 min read</span>
+                            </div>
+                            <h2>Importance of Precision Farming</h2>
+                            <p>Precision farming represents a revolutionary approach to agriculture that uses technology to optimize field-level management with regard to crop farming. By utilizing GPS, sensors, and data analytics, farmers can make more informed decisions about when, where, and how much to plant, fertilize, and harvest. This targeted approach not only increases yields but also reduces waste and environmental impact.</p>
+                            <button class="read-more">
+                                Read more <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="blog-post">
+                        <div class="blog-image">
+                            <img src="images/ai-agriculture.jpg" alt="AI in Agriculture">
+                            <div class="blog-category">Innovation</div>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="fas fa-user"></i> Prof. Michael Chen</span>
+                                <span><i class="fas fa-calendar"></i> March 10, 2024</span>
+                                <span>7 min read</span>
+                            </div>
+                            <h2>How AI Is Revolutionizing Agriculture</h2>
+                            <p>Artificial Intelligence is transforming agriculture through predictive analytics, automated farming equipment, and crop monitoring systems. Machine learning algorithms can analyze vast amounts of data from weather patterns, soil conditions, and crop health to provide actionable insights. AI-powered drones and robots are now capable of planting seeds, applying fertilizers, and harvesting crops with unprecedented precision and efficiency.</p>
+                            <button class="read-more">
+                                Read more <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Newsletter Signup -->
+                <div class="card gradient-card">
+                    <h3>Want to Learn More?</h3>
+                    <p>Subscribe to our newsletter for the latest updates on agricultural technology and smart farming practices.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" class="newsletter-input">
+                        <button class="btn btn-primary">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Tab -->
+            <div id="about" class="tab-content">
+                <div class="about-hero">
+                    <div class="about-content">
+                        <h1>What is <span class="gradient-text">Smart Agriculture</span>?</h1>
+                        <p>Smart agriculture, also known as precision agriculture, is a farming management concept that uses information technology and a wide array of items such as GPS guidance, control systems, sensors, robotics, drones, autonomous vehicles, automated hardware, variable rate technology, and software.</p>
+                        <p>By collecting and analyzing data about soil conditions, weather patterns, crop health, and equipment performance, smart agriculture enables farmers to:</p>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check-circle"></i> Make informed decisions about planting, fertilizing, and harvesting</li>
+                            <li><i class="fas fa-check-circle"></i> Optimize resource utilization and reduce environmental impact</li>
+                            <li><i class="fas fa-check-circle"></i> Increase productivity and profitability</li>
+                        </ul>
+                    </div>
+                    <div class="about-image">
+                        <img src="images/agriculture-drone.jpg" alt="Smart Agriculture Technology">
+                    </div>
+                </div>
+
+                <!-- Benefits Section -->
+                <section class="benefits-section">
+                    <h2 class="section-title">Benefits of Smart Agriculture</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Increases Yield</h3>
+                            <p>Optimize growing conditions and improve crop productivity by up to 30%</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Reduces Waste</h3>
+                            <p>Minimize fertilizer and water waste through precise application and monitoring</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <h3>Early Disease Detection</h3>
+                            <p>Identify plant diseases early to prevent crop loss and ensure healthy harvests</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3>AI-Powered Decisions</h3>
+                            <p>Leverage artificial intelligence to make data-driven farming decisions</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Technology Stack -->
+                <section class="tech-stack">
+                    <div class="card gradient-card">
+                        <h2 class="section-title">Technologies We Use</h2>
+                        <div class="tech-grid">
+                            <div class="tech-item">
+                                <div class="tech-icon">🤖</div>
+                                <h3>Artificial Intelligence</h3>
+                                <p>Machine learning algorithms for crop prediction and disease detection</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon">📡</div>
+                                <h3>IoT Sensors</h3>
+                                <p>Real-time monitoring of environmental conditions and crop health</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon">📊</div>
+                                <h3>Data Analytics</h3>
+                                <p>Advanced analytics for yield prediction and optimization strategies</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Mission Statement -->
+                <section class="mission">
+                    <div class="card primary-card">
+                        <h2>Our Mission</h2>
+                        <p>To empower farmers worldwide with cutting-edge technology and data-driven insights, helping them achieve sustainable agriculture, improve yields, and contribute to global food security while preserving our environment for future generations.</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Crop Yield Prediction Tab -->
+            <div id="prediction" class="tab-content">
+                <div class="prediction-header">
+                    <h1>Crop Yield Prediction</h1>
+                    <p>Enter agricultural parameters to predict crop yield and get fertilizer recommendations</p>
+                </div>
+
+                <div class="prediction-container">
+                    <div class="prediction-form">
+                        <div class="card">
+                            <h3><i class="fas fa-seedling"></i> Agricultural Parameters</h3>
+                            <form id="predictionForm">
+                                <div class="form-grid">
+                                    <div class="form-group full-width">
+                                        <label for="cropType">Crop Type</label>
+                                        <select id="cropType" name="cropType" required>
+                                            <option value="">Select crop type</option>
+                                            <option value="Wheat">Wheat</option>
+                                            <option value="Rice">Rice</option>
+                                            <option value="Maize">Maize</option>
+                                            <option value="Cotton">Cotton</option>
+                                            <option value="Sugarcane">Sugarcane</option>
+                                            <option value="Soybean">Soybean</option>
+                                            <option value="Barley">Barley</option>
+                                            <option value="Millet">Millet</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="area">Area (hectares)</label>
+                                        <input type="number" id="area" name="area" placeholder="e.g., 10" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="temperature">Temperature (°C)</label>
+                                        <input type="number" id="temperature" name="temperature" placeholder="e.g., 25" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="rainfall">Rainfall (mm)</label>
+                                        <input type="number" id="rainfall" name="rainfall" placeholder="e.g., 800" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="humidity">Humidity (%)</label>
+                                        <input type="number" id="humidity" name="humidity" placeholder="e.g., 70" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="soilPh">Soil pH</label>
+                                        <input type="number" step="0.1" id="soilPh" name="soilPh" placeholder="e.g., 6.5" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="nitrogen">Nitrogen (kg/ha)</label>
+                                        <input type="number" id="nitrogen" name="nitrogen" placeholder="e.g., 120" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="phosphorus">Phosphorus (kg/ha)</label>
+                                        <input type="number" id="phosphorus" name="phosphorus" placeholder="e.g., 60" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="potassium">Potassium (kg/ha)</label>
+                                        <input type="number" id="potassium" name="potassium" placeholder="e.g., 80" required>
+                                    </div>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary btn-large full-width">
+                                    <span id="predictBtnText">Predict Yield</span>
+                                    <i class="fas fa-chart-line"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="prediction-results">
+                        <div id="predictionPlaceholder" class="card placeholder-card">
+                            <i class="fas fa-thermometer-half placeholder-icon"></i>
+                            <h3>Ready to Predict</h3>
+                            <p>Fill in the agricultural parameters and click "Predict Yield" to get your crop yield estimation</p>
+                        </div>
+
+                        <div id="predictionResult" class="prediction-result" style="display: none;">
+                            <div class="card gradient-card">
+                                <h3>Prediction Results</h3>
+                                <div class="result-value">
+                                    <span id="yieldValue">0</span> tons/hectare
+                                </div>
+                                <p>Estimated Yield</p>
+                                <p class="confidence">Confidence: <span id="confidence">0</span>%</p>
+                            </div>
+
+                            <div class="card">
+                                <h3>Recommended Fertilizer Application</h3>
+                                <div class="fertilizer-grid">
+                                    <div class="fertilizer-item">
+                                        <div class="fertilizer-icon nitrogen">N</div>
+                                        <div class="fertilizer-value" id="nitrogenRec">0</div>
+                                        <div class="fertilizer-label">Nitrogen</div>
+                                    </div>
+                                    <div class="fertilizer-item">
+                                        <div class="fertilizer-icon phosphorus">P</div>
+                                        <div class="fertilizer-value" id="phosphorusRec">0</div>
+                                        <div class="fertilizer-label">Phosphorus</div>
+                                    </div>
+                                    <div class="fertilizer-item">
+                                        <div class="fertilizer-icon potassium">K</div>
+                                        <div class="fertilizer-value" id="potassiumRec">0</div>
+                                        <div class="fertilizer-label">Potassium</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Disease Detection Tab -->
+            <div id="disease" class="tab-content">
+                <div class="disease-header">
+                    <h1>Plant Disease Detector</h1>
+                    <p>Upload an image of your plant or leaf to detect diseases and get treatment recommendations</p>
+                </div>
+
+                <div class="disease-container">
+                    <div class="disease-upload">
+                        <div class="card">
+                            <h3><i class="fas fa-camera"></i> Upload Plant Image</h3>
+                            <div class="upload-area" id="uploadArea">
+                                <div class="upload-content" id="uploadContent">
+                                    <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                                    <p>Upload plant image</p>
+                                    <span>PNG, JPG up to 10MB</span>
+                                </div>
+                                <img id="uploadedImage" class="uploaded-image" style="display: none;">
+                            </div>
+                            
+                            <input type="file" id="imageInput" accept="image/*" style="display: none;">
+                            
+                            <div class="upload-buttons">
+                                <button class="btn btn-outline" onclick="document.getElementById('imageInput').click()">
+                                    <i class="fas fa-upload"></i>
+                                    Choose Image
+                                </button>
+                                <button class="btn btn-primary" onclick="document.getElementById('imageInput').click()">
+                                    <i class="fas fa-camera"></i>
+                                    Take Photo
+                                </button>
+                            </div>
+
+                            <button id="analyzeBtn" class="btn btn-primary btn-large full-width" style="display: none;" onclick="analyzeImage()">
+                                <span id="analyzeBtnText">Analyze Image</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="disease-results">
+                        <div id="analysisPlaceholder" class="card placeholder-card">
+                            <img src="C:\Users\dell\Desktop\agri.jpg" alt="Plant Disease Detection" class="placeholder-image">
+                            <h3>Ready to Analyze</h3>
+                            <p>Upload a clear image of your plant leaves to get started with disease detection</p>
+                        </div>
+
+                        <div id="analysisLoading" class="card" style="display: none;">
+                            <div class="loading-spinner"></div>
+                            <h3>Analyzing Image</h3>
+                            <p>Our AI is examining your plant image for disease detection...</p>
+                        </div>
+
+                        <div id="analysisResult" class="analysis-result" style="display: none;">
+                            <div class="card gradient-card">
+                                <h3>Detection Results</h3>
+                                <div class="disease-name" id="diseaseName">Leaf Blight</div>
+                                <p>Confidence: <span id="diseaseConfidence">89</span>%</p>
+                                <div class="confidence-bar">
+                                    <div class="confidence-fill" id="confidenceFill"></div>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <h3>Recommended Treatment</h3>
+                                <div class="treatment-section">
+                                    <h4>Treatment</h4>
+                                    <p id="treatmentText">Apply Mancozeb 75% WP at 2g per liter of water. Spray every 7-10 days.</p>
+                                </div>
+                                <div class="treatment-section">
+                                    <h4>Prevention</h4>
+                                    <p id="preventionText">Ensure proper drainage and avoid overhead watering.</p>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <h3>Actions</h3>
+                                <div class="action-language">
+                                    <i class="fas fa-globe"></i>
+                                    <select id="diseaseLanguage">
+                                        <option value="English">English</option>
+                                        <option value="Hindi">Hindi</option>
+                                        <option value="Telugu">Telugu</option>
+                                        <option value="Tamil">Tamil</option>
+                                        <option value="Spanish">Spanish</option>
+                                        <option value="French">French</option>
+                                    </select>
+                                </div>
+                                <div class="action-buttons">
+                                    <button class="btn btn-outline" onclick="downloadDiseaseReport()">
+                                        <i class="fas fa-download"></i>
+                                        Download Report
+                                    </button>
+                                    <button class="btn btn-primary" onclick="shareDiseaseResult()">
+                                        <i class="fas fa-share-alt"></i>
+                                        Share Result
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live Sensors Tab -->
+            <div id="sensors" class="tab-content">
+                <div class="sensors-header">
+                    <h1>Live Sensor Data</h1>
+                    <p>Real-time monitoring of environmental conditions in your fields</p>
+                    <div class="last-updated">
+                        <div class="status-dot"></div>
+                        <span>Last updated: <span id="lastUpdated">Loading...</span></span>
+                    </div>
+                </div>
+
+                <!-- System Status -->
+                <div class="card gradient-card">
+                    <h3>System Status</h3>
+                    <div class="battery-status">
+                        <i class="fas fa-bolt"></i>
+                        <span>Battery Level</span>
+                        <div class="battery-bar">
+                            <div class="battery-fill" id="batteryFill"></div>
+                        </div>
+                        <span id="batteryLevel">87%</span>
+                    </div>
+                </div>
+
+                <!-- Sensors Grid -->
+                <div class="sensors-grid" id="sensorsGrid">
+                    <!-- Sensors will be populated by JavaScript -->
+                </div>
+
+                <!-- Alerts Section -->
+                <div class="card">
+                    <h3>Recent Alerts</h3>
+                    <div class="alerts-list">
+                        <div class="alert alert-warning">
+                            <div class="alert-indicator"></div>
+                            <div class="alert-content">
+                                <h4>Soil moisture approaching minimum threshold</h4>
+                                <p>Consider irrigation in the next 24 hours</p>
+                            </div>
+                            <span class="alert-time">2 hours ago</span>
+                        </div>
+                        <div class="alert alert-info">
+                            <div class="alert-indicator"></div>
+                            <div class="alert-content">
+                                <h4>Temperature optimal for crop growth</h4>
+                                <p>Current conditions are ideal for photosynthesis</p>
+                            </div>
+                            <span class="alert-time">5 hours ago</span>
+                        </div>
+                        <div class="alert alert-success">
+                            <div class="alert-indicator"></div>
+                            <div class="alert-content">
+                                <h4>All sensors functioning normally</h4>
+                                <p>System health check completed successfully</p>
+                            </div>
+                            <span class="alert-time">1 day ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Analytics Tab -->
+            <div id="analytics" class="tab-content">
+                <div class="analytics-header">
+                    <h1>Agriculture Analytics</h1>
+                    <p>Comprehensive analysis of crop yields, weather patterns, and farming performance</p>
+                    <div class="demo-badge">
+                        <i class="fas fa-calendar-alt"></i>
+                        Sample data for demonstration
+                    </div>
+                </div>
+
+                <!-- Key Metrics -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-content">
+                            <div class="metric-label">Total Yield</div>
+                            <div class="metric-value">18.3</div>
+                            <div class="metric-unit">tons/hectare</div>
+                        </div>
+                        <div class="metric-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-content">
+                            <div class="metric-label">Avg Growth</div>
+                            <div class="metric-value positive">+7.8%</div>
+                            <div class="metric-unit">vs last season</div>
+                        </div>
+                        <div class="metric-icon success">
+                            <i class="fas fa-trending-up"></i>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-content">
+                            <div class="metric-label">Active Fields</div>
+                            <div class="metric-value">12</div>
+                            <div class="metric-unit">monitoring zones</div>
+                        </div>
+                        <div class="metric-icon info">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-content">
+                            <div class="metric-label">Efficiency</div>
+                            <div class="metric-value">94%</div>
+                            <div class="metric-unit">resource usage</div>
+                        </div>
+                        <div class="metric-icon warning">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Crop Yield Comparison -->
+                <div class="card">
+                    <h3>Crop Yield Comparison (tons/hectare)</h3>
+                    <div class="yield-comparison" id="yieldComparison">
+                        <!-- Populated by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="analytics-row">
+                    <!-- Monthly Production Trend -->
+                    <div class="card">
+                        <h3>Monthly Production Trend</h3>
+                        <div class="production-trend" id="productionTrend">
+                            <!-- Populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Weather Impact Analysis -->
+                    <div class="card">
+                        <h3>Weather Impact on Crops</h3>
+                        <div class="weather-impact" id="weatherImpact">
+                            <!-- Populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Top Performing Fields -->
+                <div class="card">
+                    <h3>Top Performing Fields</h3>
+                    <div class="top-fields" id="topFields">
+                        <!-- Populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Smart Tips Tab -->
+            <div id="tips" class="tab-content">
+                <div class="tips-header">
+                    <h1>Smart Farming Tips & Best Practices</h1>
+                    <p>Proven strategies and techniques to improve your agricultural productivity and sustainability</p>
+                </div>
+
+                <!-- Category Filter -->
+                <div class="card gradient-card">
+                    <div class="category-filters">
+                        <button class="filter-btn active" data-category="all">All Tips</button>
+                        <button class="filter-btn" data-category="Water Management">Water Management</button>
+                        <button class="filter-btn" data-category="Soil Health">Soil Health</button>
+                        <button class="filter-btn" data-category="Pest Control">Pest Control</button>
+                        <button class="filter-btn" data-category="Planting">Planting</button>
+                    </div>
+                </div>
+
+                <!-- Tips Grid -->
+                <div class="tips-grid" id="tipsGrid">
+                    <!-- Populated by JavaScript -->
+                </div>
+
+                <!-- Implementation Guide -->
+                <div class="card">
+                    <h3>Quick Implementation Guide</h3>
+                    <div class="implementation-guide">
+                        <div class="guide-step">
+                            <div class="guide-icon">🌱</div>
+                            <h4>Start Small</h4>
+                            <p>Begin with one or two practices that match your current skill level and gradually expand</p>
+                        </div>
+                        <div class="guide-step">
+                            <div class="guide-icon">📊</div>
+                            <h4>Monitor Results</h4>
+                            <p>Track the impact of each practice on your yields, costs, and soil health over time</p>
+                        </div>
+                        <div class="guide-step">
+                            <div class="guide-icon">🤝</div>
+                            <h4>Share Knowledge</h4>
+                            <p>Connect with other farmers to share experiences and learn from their successes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seasonal Calendar -->
+                <div class="card seasonal-card">
+                    <h3>Seasonal Farming Calendar</h3>
+                    <div class="seasonal-grid">
+                        <div class="season">
+                            <h4>Spring</h4>
+                            <ul>
+                                <li>• Soil testing</li>
+                                <li>• Seed preparation</li>
+                                <li>• Equipment maintenance</li>
+                            </ul>
+                        </div>
+                        <div class="season">
+                            <h4>Summer</h4>
+                            <ul>
+                                <li>• Irrigation management</li>
+                                <li>• Pest monitoring</li>
+                                <li>• Fertilizer application</li>
+                            </ul>
+                        </div>
+                        <div class="season">
+                            <h4>Autumn</h4>
+                            <ul>
+                                <li>• Harvest planning</li>
+                                <li>• Storage preparation</li>
+                                <li>• Cover crop seeding</li>
+                            </ul>
+                        </div>
+                        <div class="season">
+                            <h4>Winter</h4>
+                            <ul>
+                                <li>• Planning next season</li>
+                                <li>• Equipment servicing</li>
+                                <li>• Education & training</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 AgriSmart Platform - Empowering Farmers with AI Technology</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
